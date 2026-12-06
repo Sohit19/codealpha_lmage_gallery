@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Image Gallery</h1>
+
+        <div id="categories" class="categories">
+          <button class="cat-btn active" data-category="all">All</button>
+          <button class="cat-btn" data-category="nature">Nature</button>
+          <button class="cat-btn" data-category="architecture">Architecture</button>
+          <button class="cat-btn" data-category="urban">Urban</button>
+          <button class="cat-btn" data-category="minimal">Minimal</button>
+        </div>
+      </header>
+
+      <section id="gallery" class="gallery"></section>
+
+      <div class="pagination">
+        <button id="prev-btn" class="page-btn" disabled>&larr; Prev</button>
+        <span id="page-num" class="page-num">Page 1</span>
+        <button id="next-btn" class="page-btn">Next &rarr;</button>
+      </div>
+    </main>
+
+    <div id="lightbox" class="lightbox">
+      <button id="close-btn" class="close-btn">&times;</button>
+      <button id="lb-prev" class="lb-btn prev">&#10094;</button>
+
+      <div class="lightbox-box">
+        <img id="lb-img" src="" alt="" />
+        <div class="lb-info">
+          <span id="lb-author"></span>
+          <span id="lb-count"></span>
+        </div>
+      </div>
+
+      <button id="lb-next" class="lb-btn next">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
